@@ -7,7 +7,7 @@
 Add the package to the `dependencies` of your `Package.swift`:
 
 ```swift
-.package(url: "https://github.com/shakurocom/CommonTypes.git", from: "1.9.6")
+.package(url: "https://github.com/shakurocom/CommonTypes.git", from: "1.9.7")
 ```
 
 and the product to your target:
