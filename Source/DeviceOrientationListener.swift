@@ -20,8 +20,7 @@ public class DeviceOrientationListener {
 
     @MainActor
     public init(accelerometerUpdateInterval: TimeInterval = 0.1) {
-        let currentDevice = DeviceType.current
-        isSimulatorMode = currentDevice == .simulatorI386 || currentDevice == .simulatorX8664
+        isSimulatorMode = DeviceType.current().isSimulator()
         _currentOrientation = UIDevice.current.orientation
         if isSimulatorMode {
             motionManager = nil
